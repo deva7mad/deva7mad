@@ -2,28 +2,66 @@
 
 # Hi, I'm Ahmad 👋
 
+<a href="https://github.com/deva7mad"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=560&lines=Payments+and+shipping+integrations;Laravel+%C2%B7+.NET+%C2%B7+Go+%C2%B7+Rust;Open-source+packages+for+PHP%2C+Go+and+Rust" alt="Payments and shipping integrations · Laravel · .NET · Go · Rust"></a>
+
 **Software engineer: Laravel, .NET and cloud backends.** Dedicated to achieving demanding development objectives according to tight schedules while producing impeccable code.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/deva7mad)
+[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/3792354)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@deva7mad)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=x&logoColor=white)](https://twitter.com/deva7mad)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat-square&logo=behance&logoColor=white)](https://behance.net/deva7mad)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white)](https://codepen.io/deva7mad)
+[![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://pinterest.com/Deva7mad)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://reddit.com/user/Street_Subject2567)
 
 </div>
 
-## 📦 Open-source packages
+## 📦 Open source
 
-| Package | What it does | |
-|---|---|---|
-| [**laravel-cybersource**](https://github.com/deva7mad/laravel-cybersource) | Card payments in Laravel with CyberSource: hosted checkout, Unified Checkout and the Payments API | [![version](https://img.shields.io/packagist/v/deva7mad/laravel-cybersource?label=&color=FF2D20)](https://packagist.org/packages/deva7mad/laravel-cybersource) [![installs](https://img.shields.io/packagist/dt/deva7mad/laravel-cybersource?label=installs)](https://packagist.org/packages/deva7mad/laravel-cybersource/stats) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/laravel-cybersource/) |
-| [**laravel-couriers-eg**](https://github.com/deva7mad/laravel-couriers-eg) | Couriers that deliver in Egypt (Bosta, J&T, Aramex, DHL and more) behind one Laravel interface | [![version](https://img.shields.io/packagist/v/deva7mad/laravel-couriers-eg?label=&color=FF2D20)](https://packagist.org/packages/deva7mad/laravel-couriers-eg) [![installs](https://img.shields.io/packagist/dt/deva7mad/laravel-couriers-eg?label=installs)](https://packagist.org/packages/deva7mad/laravel-couriers-eg/stats) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/laravel-couriers-eg/) |
-| [**cybersource-secure-acceptance**](https://github.com/deva7mad/cybersource-secure-acceptance) 🦀 | Rust crate: sign CyberSource Hosted Checkout requests and verify the signed replies. Works with any Rust web framework | [![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white)](https://github.com/deva7mad/cybersource-secure-acceptance) [![CI](https://github.com/deva7mad/cybersource-secure-acceptance/actions/workflows/ci.yml/badge.svg)](https://github.com/deva7mad/cybersource-secure-acceptance/actions/workflows/ci.yml) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/cybersource-secure-acceptance/) |
-| [**couriers-eg-go**](https://github.com/deva7mad/couriers-eg-go) 🐹 | Go module: Egyptian couriers (Bosta, J&T, SideUp, Fincart) behind one interface, with smart routing, config-only carriers and status learning. Zero dependencies | [![Go Reference](https://pkg.go.dev/badge/github.com/deva7mad/couriers-eg-go.svg)](https://pkg.go.dev/github.com/deva7mad/couriers-eg-go) [![CI](https://github.com/deva7mad/couriers-eg-go/actions/workflows/ci.yml/badge.svg)](https://github.com/deva7mad/couriers-eg-go/actions/workflows/ci.yml) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/couriers-eg-go/) |
-| [**couriers-eg**](https://github.com/deva7mad/couriers-eg-rs) 🦀 | Rust crate: Egyptian couriers (Bosta, J&T, SideUp, Fincart) behind one async interface, with smart routing, config-only carriers and status learning | [![crates.io](https://img.shields.io/crates/v/couriers-eg?label=&color=000000&logo=rust)](https://crates.io/crates/couriers-eg) [![CI](https://github.com/deva7mad/couriers-eg-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/deva7mad/couriers-eg-rs/actions/workflows/ci.yml) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/couriers-eg-rs/) |
+### 💳 Payments: CyberSource
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/deva7mad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/deva7mad) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@deva7mad) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/Deva7mad) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Street_Subject2567) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/3792354) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/deva7mad) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/deva7mad) 
+| Package | | What it does | Links |
+|---|:---:|---|---|
+| [**laravel-cybersource**](https://github.com/deva7mad/laravel-cybersource) | <img src="https://skillicons.dev/icons?i=laravel" width="22" alt="Laravel"> | Card payments in Laravel with CyberSource: hosted checkout, Unified Checkout and the Payments API | [![version](https://img.shields.io/packagist/v/deva7mad/laravel-cybersource?label=&color=FF2D20)](https://packagist.org/packages/deva7mad/laravel-cybersource) [![installs](https://img.shields.io/packagist/dt/deva7mad/laravel-cybersource?label=installs)](https://packagist.org/packages/deva7mad/laravel-cybersource/stats) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/laravel-cybersource/) |
+| [**cybersource-secure-acceptance**](https://github.com/deva7mad/cybersource-secure-acceptance) | <img src="https://skillicons.dev/icons?i=rust" width="22" alt="Rust"> | Sign CyberSource Hosted Checkout requests and verify the signed replies. Works with any Rust web framework | [![CI](https://github.com/deva7mad/cybersource-secure-acceptance/actions/workflows/ci.yml/badge.svg)](https://github.com/deva7mad/cybersource-secure-acceptance/actions/workflows/ci.yml) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/cybersource-secure-acceptance/) |
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![AZUREDEVOPS](https://img.shields.io/badge/azuredevops-0078D7.svg?style=for-the-badge&logo=azuredevops&logoColor=white&color=%230078D7) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![SONARQUBE](https://img.shields.io/badge/sonarqube-4E9BCD.svg?style=for-the-badge&logo=sonarqube&logoColor=white&color=%234E9BCD) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![GIT](https://img.shields.io/badge/Git-fc6d26?style=for-the-badge&logo=git&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+### 🚚 Shipping in Egypt
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Bosta, J&T, SideUp, Fincart and more behind one interface, with smart routing, config-only carriers and status learning.
 
-# 📊 GitHub Stats:
-![GitHub streak](https://streak-stats.demolab.com/?user=deva7mad&theme=dark&hide_border=false)
+| Package | | What it does | Links |
+|---|:---:|---|---|
+| [**laravel-couriers-eg**](https://github.com/deva7mad/laravel-couriers-eg) | <img src="https://skillicons.dev/icons?i=laravel" width="22" alt="Laravel"> | 13 couriers including Aramex, DHL, FedEx and UPS, with rate cards and signed webhooks | [![version](https://img.shields.io/packagist/v/deva7mad/laravel-couriers-eg?label=&color=FF2D20)](https://packagist.org/packages/deva7mad/laravel-couriers-eg) [![installs](https://img.shields.io/packagist/dt/deva7mad/laravel-couriers-eg?label=installs)](https://packagist.org/packages/deva7mad/laravel-couriers-eg/stats) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/laravel-couriers-eg/) |
+| [**couriers-eg-go**](https://github.com/deva7mad/couriers-eg-go) | <img src="https://skillicons.dev/icons?i=go" width="22" alt="Go"> | Go module with zero dependencies | [![Go Reference](https://pkg.go.dev/badge/github.com/deva7mad/couriers-eg-go.svg)](https://pkg.go.dev/github.com/deva7mad/couriers-eg-go) [![CI](https://github.com/deva7mad/couriers-eg-go/actions/workflows/ci.yml/badge.svg)](https://github.com/deva7mad/couriers-eg-go/actions/workflows/ci.yml) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/couriers-eg-go/) |
+| [**couriers-eg**](https://github.com/deva7mad/couriers-eg-rs) | <img src="https://skillicons.dev/icons?i=rust" width="22" alt="Rust"> | Rust crate with one async interface | [![crates.io](https://img.shields.io/crates/v/couriers-eg?label=&color=000000&logo=rust)](https://crates.io/crates/couriers-eg) [![CI](https://github.com/deva7mad/couriers-eg-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/deva7mad/couriers-eg-rs/actions/workflows/ci.yml) [![docs](https://img.shields.io/badge/docs-site-0b7a4b)](https://deva7mad.github.io/couriers-eg-rs/) |
+
+## 🧰 Tech stack
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=cs,php,rust,go,python&perline=10" alt="C#, PHP, Rust, Go, Python"> |
+| **Frameworks** | <img src="https://skillicons.dev/icons?i=dotnet,laravel,symfony,wordpress,graphql&perline=10" alt=".NET, Laravel, Symfony, WordPress, GraphQL"> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,git,linux&perline=10" alt="AWS, Azure, Docker, Kubernetes, Jenkins, Git, Linux"> |
+| **Data & messaging** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,cassandra,dynamodb,elasticsearch,firebase,supabase,kafka,rabbitmq&perline=12" alt="PostgreSQL, MySQL, SQLite, MongoDB, Redis, Cassandra, DynamoDB, Elasticsearch, Firebase, Supabase, Kafka, RabbitMQ"> |
+| **Also** | SQL Server · MariaDB · Azure DevOps · SonarQube · Apache · Strapi · Socket.IO · JWT · Swagger · Jira · Trello · Notion |
+
+## 📊 Activity
+
+<div align="center">
+
+![GitHub streak](https://streak-stats.demolab.com/?user=deva7mad&theme=dark&hide_border=true)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deva7mad/deva7mad/output/github-snake-dark.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/deva7mad/deva7mad/output/github-snake.svg">
+</picture>
+
+</div>
+
+<details>
+<summary>✍️ Random dev quote</summary>
+
+![Random dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</details>
