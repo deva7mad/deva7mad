@@ -59,9 +59,13 @@ Bosta, J&T, SideUp, Fincart and more behind one interface, with smart routing, c
 
 </div>
 
-<details>
+<div align="center">
+
+<details open>
 <summary>✍️ Random dev quote</summary>
 
 ![Random dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 </details>
+
+</div>
