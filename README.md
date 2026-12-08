@@ -1,3 +1,17 @@
+<div align="center">
+
+# Hi, I'm Ahmad 👋
+
+**Software engineer: Laravel, .NET and cloud backends.** Dedicated to achieving demanding development objectives according to tight schedules while producing impeccable code.
+
+</div>
+
+## 📦 Open-source packages
+
+| Package | What it does | |
+|---|---|---|
+| [**laravel-cybersource**](https://github.com/deva7mad/laravel-cybersource) | Card payments in Laravel with CyberSource: hosted checkout, Unified Checkout and the Payments API | [![version](https://img.shields.io/packagist/v/deva7mad/laravel-cybersource?label=&color=FF2D20)](https://packagist.org/packages/deva7mad/laravel-cybersource) [![installs](https://img.shields.io/packagist/dt/deva7mad/laravel-cybersource?label=installs)](https://packagist.org/packages/deva7mad/laravel-cybersource/stats) |
+| [**laravel-couriers-eg**](https://github.com/deva7mad/laravel-couriers-eg) | Couriers that deliver in Egypt (Bosta, J&T, Aramex, DHL and more) behind one Laravel interface | [![version](https://img.shields.io/packagist/v/deva7mad/laravel-couriers-eg?label=&color=FF2D20)](https://packagist.org/packages/deva7mad/laravel-couriers-eg) [![installs](https://img.shields.io/packagist/dt/deva7mad/laravel-couriers-eg?label=installs)](https://packagist.org/packages/deva7mad/laravel-couriers-eg/stats) |
 
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/deva7mad) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/deva7mad) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@deva7mad) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/Deva7mad) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Street_Subject2567) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/3792354) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/deva7mad) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/deva7mad) 
@@ -9,15 +23,4 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=deva7mad&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=deva7mad&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=deva7mad&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=deva7mad&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=deva7mad&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![GitHub streak](https://streak-stats.demolab.com/?user=deva7mad&theme=dark&hide_border=false)
